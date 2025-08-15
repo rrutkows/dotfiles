@@ -1,0 +1,2 @@
+[Service]
+ExecStart=%h/dev/FlareSolverr/.venv/bin/python3 %h/dev/FlareSolverr/src/flaresolverr.py
