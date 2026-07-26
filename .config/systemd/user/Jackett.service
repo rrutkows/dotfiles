@@ -3,4 +3,4 @@ Requires=FlareSolverr.service
 
 [Service]
 WorkingDirectory=%h/dev/Jackett/src/Jackett.Server
-ExecStart=%h/.dotnet/dotnet run --framework net8.0 --configuration Release
+ExecStart=dotnet run --framework net9.0 --configuration Release
